@@ -1,0 +1,14 @@
+Oscilador Hartley emisor comun f0 aprox 1.1MHz
+VCC vcc 0 DC 12
+Q1 col base emit Q2N2222
+L1 col vcc 100u
+L2 vcc bl 100u
+C1 col bl 100p
+CB bl base 1n
+RB1 vcc base 47k
+RB2 base 0 10k
+RE emit 0 1k
+CE emit 0 100n
+.model Q2N2222 NPN(Is=14.34f Xti=3 Eg=1.11 Vaf=74.03 Bf=255.9 Ne=1.307 Ise=14.34f Ikf=.2847 Xtb=1.5 Br=6.092 Nc=2 Isc=0 Ikr=0 Rc=1 Cjc=7.306p Mjc=.3416 Vjc=.75 Fc=.5 Cje=22.01p Mje=.377 Vje=.75 Tr=46.91n Tf=411.1p Itf=.6 Vtf=1.7 Xtf=3 Rb=10)
+.tran 20n 100u
+.end

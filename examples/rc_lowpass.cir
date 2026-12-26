@@ -1,0 +1,6 @@
+Filtro paso bajo RC
+V1 Vin 0 SIN(0 10 1k) AC 10
+R1 Vin Vout 1k
+C1 Vout 0 10n
+.tran 1u 5m
+.end

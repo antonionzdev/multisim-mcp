@@ -1,0 +1,29 @@
+[project]
+name = "multisim-mcp"
+version = "0.1.0"
+description = "MCP server for NI Multisim 14.x: inspect, edit values and simulate circuits from an AI assistant"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+multisim-mcp = "multisim_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["multisim_mcp"]
+
+[tool.setuptools.package-data]
+multisim_mcp = ["worker/*.ps1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
